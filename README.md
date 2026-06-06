@@ -1,6 +1,6 @@
-# 福盛科技網站 GitHub Pages 專案
+﻿# fushing
 
-這個資料夾是福盛科技網站的 GitHub Pages 版本來源。
+福盛科技網站 GitHub Pages 專案。
 
 ## 主要檔案
 
@@ -30,11 +30,5 @@ powershell -ExecutionPolicy Bypass -File tests\pages-check.ps1
 發布後網址通常會是：
 
 ```text
-https://<github-user>.github.io/<repository-name>/
-```
-
-如果 repository 名稱是 `<github-user>.github.io`，網址會是：
-
-```text
-https://<github-user>.github.io/
+https://a860399-collab.github.io/fushing/
 ```
