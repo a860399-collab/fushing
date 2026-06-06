@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg-f" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061526"/>
+      <stop offset="100%" stop-color="#0a3050"/>
+    </linearGradient>
+    <radialGradient id="glow-f" cx="50%" cy="48%" r="38%">
+      <stop offset="0%" stop-color="#19a9c9" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#19a9c9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg-f)"/>
+  <line x1="0" y1="75" x2="400" y2="75" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="0" y1="150" x2="400" y2="150" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="0" y1="225" x2="400" y2="225" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="100" y1="0" x2="100" y2="300" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="200" y1="0" x2="200" y2="300" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="300" y1="0" x2="300" y2="300" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <rect width="400" height="300" fill="url(#glow-f)"/>
+  <!-- left tank -->
+  <rect x="52" y="72" width="80" height="100" rx="6" fill="rgba(25,169,201,0.12)" stroke="#19a9c9" stroke-width="2"/>
+  <text x="92" y="108" text-anchor="middle" fill="#19a9c9" font-family="Arial,sans-serif" font-size="13" font-weight="700">V²⁺</text>
+  <text x="92" y="128" text-anchor="middle" fill="#19a9c9" font-size="11" font-family="Arial,sans-serif">V³⁺</text>
+  <text x="92" y="156" text-anchor="middle" fill="rgba(255,255,255,0.55)" font-family="Arial,sans-serif" font-size="10">Electrolyte</text>
+  <!-- cell stack center -->
+  <rect x="160" y="62" width="80" height="120" rx="4" fill="rgba(25,169,201,0.08)" stroke="#19a9c9" stroke-width="2.5"/>
+  <line x1="180" y1="62" x2="180" y2="182" stroke="#19a9c9" stroke-opacity="0.25" stroke-width="1"/>
+  <line x1="200" y1="62" x2="200" y2="182" stroke="rgba(255,255,255,0.15)" stroke-width="2" stroke-dasharray="4,4"/>
+  <line x1="220" y1="62" x2="220" y2="182" stroke="#19a9c9" stroke-opacity="0.25" stroke-width="1"/>
+  <text x="200" y="127" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="10">Cell Stack</text>
+  <!-- right tank -->
+  <rect x="268" y="72" width="80" height="100" rx="6" fill="rgba(26,168,137,0.12)" stroke="#1aa889" stroke-width="2"/>
+  <text x="308" y="108" text-anchor="middle" fill="#1aa889" font-family="Arial,sans-serif" font-size="13" font-weight="700">VO₂⁺</text>
+  <text x="308" y="128" text-anchor="middle" fill="#1aa889" font-size="11" font-family="Arial,sans-serif">VO²⁺</text>
+  <text x="308" y="156" text-anchor="middle" fill="rgba(255,255,255,0.55)" font-family="Arial,sans-serif" font-size="10">Electrolyte</text>
+  <!-- flow arrows top -->
+  <path d="M132 85 L160 85" stroke="#19a9c9" stroke-width="1.5" fill="none"/>
+  <polygon points="158,81 165,85 158,89" fill="#19a9c9"/>
+  <path d="M240 85 L268 85" stroke="#1aa889" stroke-width="1.5" fill="none"/>
+  <polygon points="266,81 273,85 266,89" fill="#1aa889"/>
+  <!-- flow arrows bottom (return) -->
+  <path d="M160 155 L132 155" stroke="#19a9c9" stroke-width="1.5" fill="none"/>
+  <polygon points="134,151 127,155 134,159" fill="#19a9c9"/>
+  <path d="M268 155 L240 155" stroke="#1aa889" stroke-width="1.5" fill="none"/>
+  <polygon points="242,151 235,155 242,159" fill="#1aa889"/>
+  <!-- pumps -->
+  <circle cx="142" cy="203" r="14" fill="none" stroke="#19a9c9" stroke-width="1.5"/>
+  <text x="142" y="207" text-anchor="middle" fill="#19a9c9" font-size="10" font-family="Arial,sans-serif">P</text>
+  <circle cx="258" cy="203" r="14" fill="none" stroke="#1aa889" stroke-width="1.5"/>
+  <text x="258" y="207" text-anchor="middle" fill="#1aa889" font-size="10" font-family="Arial,sans-serif">P</text>
+  <!-- label -->
+  <text x="200" y="243" text-anchor="middle" fill="#ffffff" fill-opacity="0.82" font-family="'Noto Sans TC',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="0.5">Flow Battery Research</text>
+  <line x1="148" y1="250" x2="252" y2="250" stroke="#19a9c9" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="200" y="268" text-anchor="middle" fill="#19a9c9" fill-opacity="0.65" font-family="Arial,sans-serif" font-size="11">Placeholder — replace with product photo</text>
+</svg>

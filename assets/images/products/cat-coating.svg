@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg-ct" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061526"/><stop offset="100%" stop-color="#091f38"/>
+    </linearGradient>
+    <radialGradient id="glow-ct" cx="50%" cy="50%" r="38%">
+      <stop offset="0%" stop-color="#19a9c9" stop-opacity="0.10"/><stop offset="100%" stop-color="#19a9c9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg-ct)"/>
+  <line x1="0" y1="75" x2="400" y2="75" stroke="#fff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="0" y1="150" x2="400" y2="150" stroke="#fff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="0" y1="225" x2="400" y2="225" stroke="#fff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="100" y1="0" x2="100" y2="300" stroke="#fff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="200" y1="0" x2="200" y2="300" stroke="#fff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="300" y1="0" x2="300" y2="300" stroke="#fff" stroke-opacity="0.04" stroke-width="1"/>
+  <rect width="400" height="300" fill="url(#glow-ct)"/>
+  <!-- Substrate rolls -->
+  <ellipse cx="95" cy="140" rx="18" ry="22" fill="rgba(25,169,201,0.12)" stroke="#19a9c9" stroke-width="1.5"/>
+  <ellipse cx="95" cy="140" rx="8" ry="10" fill="rgba(25,169,201,0.2)" stroke="#19a9c9" stroke-width="1"/>
+  <ellipse cx="305" cy="140" rx="18" ry="22" fill="rgba(25,169,201,0.12)" stroke="#19a9c9" stroke-width="1.5"/>
+  <ellipse cx="305" cy="140" rx="8" ry="10" fill="rgba(25,169,201,0.2)" stroke="#19a9c9" stroke-width="1"/>
+  <!-- Substrate web -->
+  <rect x="95" y="132" width="210" height="16" rx="2" fill="rgba(255,255,255,0.06)" stroke="rgba(25,169,201,0.3)" stroke-width="1"/>
+  <!-- Coating head -->
+  <rect x="168" y="90" width="64" height="28" rx="4" fill="rgba(25,169,201,0.18)" stroke="#19a9c9" stroke-width="2"/>
+  <rect x="178" y="118" width="44" height="14" rx="2" fill="rgba(25,169,201,0.25)" stroke="#19a9c9" stroke-width="1.5"/>
+  <!-- Coating slot -->
+  <line x1="193" y1="132" x2="207" y2="132" stroke="#1aa889" stroke-width="2"/>
+  <!-- Slurry droplets -->
+  <ellipse cx="193" cy="136" rx="2" ry="1.5" fill="#1aa889" fill-opacity="0.6"/>
+  <ellipse cx="200" cy="137" rx="2" ry="1.5" fill="#1aa889" fill-opacity="0.6"/>
+  <ellipse cx="207" cy="136" rx="2" ry="1.5" fill="#1aa889" fill-opacity="0.6"/>
+  <!-- Coating layer on web -->
+  <rect x="113" y="132" width="80" height="5" rx="1" fill="rgba(26,168,137,0.35)"/>
+  <!-- Tension arrows -->
+  <path d="M122 140 L115 140" stroke="#19a9c9" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M278 140 L285 140" stroke="#19a9c9" stroke-width="1.5"/>
+  <polygon points="285,137 291,140 285,143" fill="#19a9c9" fill-opacity="0.7"/>
+  <!-- Labels -->
+  <text x="200" y="246" text-anchor="middle" fill="#fff" fill-opacity="0.82" font-family="'Noto Sans TC',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="0.5">塗布設備</text>
+  <line x1="140" y1="254" x2="260" y2="254" stroke="#19a9c9" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="200" y="272" text-anchor="middle" fill="#19a9c9" fill-opacity="0.6" font-family="Arial,sans-serif" font-size="10">Coating Equipment</text>
+</svg>

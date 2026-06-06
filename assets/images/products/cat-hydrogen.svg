@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg-h" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061526"/>
+      <stop offset="100%" stop-color="#072840"/>
+    </linearGradient>
+    <radialGradient id="glow-h" cx="50%" cy="45%" r="35%">
+      <stop offset="0%" stop-color="#19a9c9" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#19a9c9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg-h)"/>
+  <line x1="0" y1="75" x2="400" y2="75" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="0" y1="150" x2="400" y2="150" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="0" y1="225" x2="400" y2="225" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="100" y1="0" x2="100" y2="300" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="200" y1="0" x2="200" y2="300" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="300" y1="0" x2="300" y2="300" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <rect width="400" height="300" fill="url(#glow-h)"/>
+  <!-- electrolyzer cell body -->
+  <rect x="130" y="68" width="140" height="140" rx="8" fill="rgba(25,169,201,0.07)" stroke="#19a9c9" stroke-width="2"/>
+  <!-- membrane -->
+  <line x1="200" y1="68" x2="200" y2="208" stroke="rgba(255,255,255,0.35)" stroke-width="3" stroke-dasharray="6,4"/>
+  <!-- anode & cathode labels -->
+  <text x="165" y="96" text-anchor="middle" fill="rgba(255,255,255,0.55)" font-family="Arial,sans-serif" font-size="10">Anode</text>
+  <text x="235" y="96" text-anchor="middle" fill="rgba(255,255,255,0.55)" font-family="Arial,sans-serif" font-size="10">Cathode</text>
+  <!-- O2 bubbles (left/anode) -->
+  <circle cx="158" cy="130" r="9" fill="none" stroke="#1aa889" stroke-width="1.5"/>
+  <text x="158" y="134" text-anchor="middle" fill="#1aa889" font-family="Arial,sans-serif" font-size="9" font-weight="700">O₂</text>
+  <circle cx="175" cy="115" r="7" fill="none" stroke="#1aa889" stroke-width="1.2"/>
+  <text x="175" y="119" text-anchor="middle" fill="#1aa889" font-family="Arial,sans-serif" font-size="8">O₂</text>
+  <!-- H2 bubbles (right/cathode) -->
+  <circle cx="242" cy="130" r="9" fill="none" stroke="#19a9c9" stroke-width="1.5"/>
+  <text x="242" y="134" text-anchor="middle" fill="#19a9c9" font-family="Arial,sans-serif" font-size="9" font-weight="700">H₂</text>
+  <circle cx="225" cy="115" r="7" fill="none" stroke="#19a9c9" stroke-width="1.2"/>
+  <text x="225" y="119" text-anchor="middle" fill="#19a9c9" font-family="Arial,sans-serif" font-size="8">H₂</text>
+  <!-- electrodes -->
+  <rect x="136" y="80" width="12" height="116" rx="2" fill="rgba(26,168,137,0.5)" stroke="#1aa889" stroke-width="1"/>
+  <rect x="252" y="80" width="12" height="116" rx="2" fill="rgba(25,169,201,0.5)" stroke="#19a9c9" stroke-width="1"/>
+  <!-- + / - symbols -->
+  <text x="148" y="214" text-anchor="middle" fill="#1aa889" font-size="16" font-family="Arial,sans-serif" font-weight="700">+</text>
+  <text x="252" y="214" text-anchor="middle" fill="#19a9c9" font-size="16" font-family="Arial,sans-serif" font-weight="700">−</text>
+  <!-- water drop & arrow -->
+  <path d="M200 50 C200 50 192 39 192 35 C192 30.5 195.6 27 200 27 C204.4 27 208 30.5 208 35 C208 39 200 50 200 50 Z" fill="rgba(25,169,201,0.5)"/>
+  <!-- H2 output label -->
+  <text x="200" y="238" text-anchor="middle" fill="#ffffff" fill-opacity="0.82" font-family="'Noto Sans TC',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="0.5">Electrolysis &amp; Hydrogen Production</text>
+  <line x1="110" y1="246" x2="290" y2="246" stroke="#19a9c9" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="200" y="264" text-anchor="middle" fill="#19a9c9" fill-opacity="0.65" font-family="Arial,sans-serif" font-size="11">Placeholder — replace with product photo</text>
+</svg>

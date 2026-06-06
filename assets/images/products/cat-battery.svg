@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg-b" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061526"/>
+      <stop offset="100%" stop-color="#0a2f55"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg-b)"/>
+  <!-- grid -->
+  <line x1="0" y1="75" x2="400" y2="75" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="0" y1="150" x2="400" y2="150" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="0" y1="225" x2="400" y2="225" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="100" y1="0" x2="100" y2="300" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="200" y1="0" x2="200" y2="300" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="300" y1="0" x2="300" y2="300" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+  <!-- radial glow -->
+  <radialGradient id="glow-b" cx="50%" cy="48%" r="38%">
+    <stop offset="0%" stop-color="#19a9c9" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#19a9c9" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="400" height="300" fill="url(#glow-b)"/>
+  <!-- battery body -->
+  <rect x="108" y="82" width="164" height="112" rx="10" fill="none" stroke="#19a9c9" stroke-width="2.5"/>
+  <!-- terminal -->
+  <rect x="272" y="123" width="20" height="30" rx="4" fill="#19a9c9" fill-opacity="0.7"/>
+  <!-- charge bars -->
+  <rect x="122" y="96" width="30" height="84" rx="5" fill="#19a9c9" fill-opacity="0.9"/>
+  <rect x="160" y="96" width="30" height="84" rx="5" fill="#19a9c9" fill-opacity="0.65"/>
+  <rect x="198" y="96" width="30" height="84" rx="5" fill="#19a9c9" fill-opacity="0.35"/>
+  <!-- separator lines -->
+  <line x1="153" y1="96" x2="153" y2="180" stroke="#061526" stroke-width="2"/>
+  <line x1="191" y1="96" x2="191" y2="180" stroke="#061526" stroke-width="2"/>
+  <line x1="229" y1="96" x2="229" y2="180" stroke="#061526" stroke-width="2"/>
+  <!-- lightning bolt -->
+  <path d="M236 105 L228 134 H240 L232 167 L256 130 H244 L252 105 Z" fill="#19a9c9" opacity="0.85"/>
+  <!-- bottom label -->
+  <text x="200" y="224" text-anchor="middle" fill="#ffffff" fill-opacity="0.82" font-family="'Noto Sans TC',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="0.5">Battery Testing System</text>
+  <line x1="148" y1="232" x2="252" y2="232" stroke="#19a9c9" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="200" y="250" text-anchor="middle" fill="#19a9c9" fill-opacity="0.65" font-family="Arial,sans-serif" font-size="11">Placeholder — replace with product photo</text>
+</svg>

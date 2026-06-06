@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg-mx" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061526"/><stop offset="100%" stop-color="#091f38"/>
+    </linearGradient>
+    <radialGradient id="glow-mx" cx="50%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#19a9c9" stop-opacity="0.12"/><stop offset="100%" stop-color="#19a9c9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg-mx)"/>
+  <line x1="0" y1="75" x2="400" y2="75" stroke="#fff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="0" y1="150" x2="400" y2="150" stroke="#fff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="0" y1="225" x2="400" y2="225" stroke="#fff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="100" y1="0" x2="100" y2="300" stroke="#fff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="200" y1="0" x2="200" y2="300" stroke="#fff" stroke-opacity="0.04" stroke-width="1"/>
+  <line x1="300" y1="0" x2="300" y2="300" stroke="#fff" stroke-opacity="0.04" stroke-width="1"/>
+  <rect width="400" height="300" fill="url(#glow-mx)"/>
+  <!-- Planetary mixer bowl -->
+  <ellipse cx="200" cy="155" rx="58" ry="70" fill="rgba(25,169,201,0.08)" stroke="#19a9c9" stroke-width="2"/>
+  <!-- Planetary orbits -->
+  <circle cx="200" cy="130" r="40" fill="none" stroke="rgba(25,169,201,0.2)" stroke-width="1" stroke-dasharray="5,4"/>
+  <!-- Main shaft -->
+  <line x1="200" y1="65" x2="200" y2="105" stroke="#19a9c9" stroke-width="3" stroke-linecap="round"/>
+  <!-- Sun gear center -->
+  <circle cx="200" cy="130" r="10" fill="rgba(25,169,201,0.4)" stroke="#19a9c9" stroke-width="1.5"/>
+  <!-- Planet gears (3) -->
+  <circle cx="200" cy="90" r="7" fill="rgba(26,168,137,0.5)" stroke="#1aa889" stroke-width="1.5"/>
+  <circle cx="165" cy="151" r="7" fill="rgba(26,168,137,0.5)" stroke="#1aa889" stroke-width="1.5"/>
+  <circle cx="235" cy="151" r="7" fill="rgba(26,168,137,0.5)" stroke="#1aa889" stroke-width="1.5"/>
+  <!-- Rotation arrows -->
+  <path d="M200 75 A28 28 0 0 1 228 103" fill="none" stroke="#19a9c9" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <polygon points="226,100 233,106 221,107" fill="#19a9c9" fill-opacity="0.7"/>
+  <!-- Slurry particles inside bowl -->
+  <circle cx="185" cy="160" r="3" fill="#19a9c9" fill-opacity="0.5"/>
+  <circle cx="210" cy="175" r="2.5" fill="#1aa889" fill-opacity="0.5"/>
+  <circle cx="195" cy="185" r="2" fill="#19a9c9" fill-opacity="0.4"/>
+  <circle cx="215" cy="163" r="3.5" fill="#1aa889" fill-opacity="0.45"/>
+  <circle cx="190" cy="175" r="2" fill="#19a9c9" fill-opacity="0.35"/>
+  <!-- Labels -->
+  <text x="200" y="246" text-anchor="middle" fill="#fff" fill-opacity="0.82" font-family="'Noto Sans TC',Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="0.5">混料制漿設備</text>
+  <line x1="120" y1="254" x2="280" y2="254" stroke="#19a9c9" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="200" y="272" text-anchor="middle" fill="#19a9c9" fill-opacity="0.6" font-family="Arial,sans-serif" font-size="10">Mixing &amp; Slurry Equipment</text>
+</svg>

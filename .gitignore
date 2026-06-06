@@ -1,0 +1,10 @@
+﻿.netlify/
+backup_before_website_redesign/
+_backup_*/
+代理產品手冊/
+*.pdf
+*.zip
+*.pptx
+*.txt
+CLAUDE_REVIEW_NOTES.md
+CODEX_TASKS.md
